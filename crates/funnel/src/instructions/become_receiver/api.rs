@@ -1,6 +1,6 @@
+use solana_program::example_mocks::solana_sdk::system_program;
 use solana_program::instruction::{AccountMeta, Instruction};
 use solana_program::pubkey::Pubkey;
-use solana_program::system_program;
 
 use crate::{
     FunnelConfig, JITO_TIP_ACCOUNT_0, JITO_TIP_ACCOUNT_1, JITO_TIP_ACCOUNT_2, JITO_TIP_ACCOUNT_3,

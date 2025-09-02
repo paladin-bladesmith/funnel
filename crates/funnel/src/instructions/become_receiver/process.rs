@@ -1,11 +1,11 @@
 use solana_program::account_info::AccountInfo;
 use solana_program::clock::Clock;
 use solana_program::entrypoint::ProgramResult;
+use solana_program::example_mocks::solana_sdk::system_instruction;
 use solana_program::instruction::{AccountMeta, Instruction};
 use solana_program::program::{invoke, invoke_signed};
 use solana_program::pubkey::Pubkey;
 use solana_program::rent::Rent;
-use solana_program::system_instruction;
 use solana_program::sysvar::Sysvar;
 
 use crate::{Funnel, LeaderState, JITO_TIP_PAYMENT_PROGRAM};

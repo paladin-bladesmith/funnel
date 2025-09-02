@@ -12,6 +12,7 @@ bpf-entrypoint = []
 crate-type = ["cdylib", "lib"]
 
 [dependencies]
+
 borsh = "1.5.1"
 bytemuck = { workspace = true, features = ["derive"] }
 sha2-const-stable = "0.1.0"

@@ -1,9 +1,10 @@
-use solana_program::account_info::AccountInfo;
+use solana_program::example_mocks::solana_sdk::system_instruction;
+use solana_program::{account_info::AccountInfo, example_mocks::solana_sdk::system_program};
 use solana_program::entrypoint::ProgramResult;
 use solana_program::program::invoke;
 use solana_program::rent::Rent;
 use solana_program::sysvar::Sysvar;
-use solana_program::{system_instruction, system_program};
+// use solana_program::{system_instruction, system_program};
 
 use crate::{Funnel, FunnelConfig};
 

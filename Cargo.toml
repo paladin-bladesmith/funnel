@@ -56,16 +56,16 @@ reqwest = "0.11.27"
 reth-metrics = { git = "https://github.com/paradigmxyz/reth", rev = "ee923befe65f50ead3272a1c2e43c81cabbec129" }
 saber_amm_cpi = { path = "./cpis/saber", features = ["no-entrypoint"] }
 serde_with = "3.8.1"
-solana-account-decoder = "2.0.13"
-solana-client = "2.0.13"
-solana-compute-budget = "2.0.13"
-solana-logger = "2.0.13"
-solana-program = "2.0.13"
-solana-program-runtime = "2.0.13"
-solana-sdk = "2.0.13"
-solana-stake-program = "2.0.13"
-solana-transaction-status = "2.0.13"
-spl-associated-token-account = { version = "5.0.0", features = ["no-entrypoint"] }
+solana-account-decoder = "3.0.0"
+solana-client = "3.0.0"
+solana-compute-budget = "3.0.0"
+solana-logger = "3.0.0"
+solana-program = "3.0.0"
+solana-program-runtime = "3.0.0"
+solana-sdk = "3.0.0"
+solana-stake-program = "3.0.0"
+solana-transaction-status = "3.0.0"
+spl-associated-token-account-interface = { version = "2.0.0", features = ["no-entrypoint"] }
 spl-discriminator = { version = "0.3.0" }
 spl-math = "0.3.0"
 spl-pod = { version = "0.4.0" }
@@ -78,7 +78,7 @@ tokio-util = "0.7.11"
 toolbox = { git = "https://github.com/OliverNChalk/toolbox-rs" }
 tracing = "0.1.40"
 tracing-appender = "0.2.3"
-tracing-subscriber = "0.3.18"
+tracing-subscriber = "0.3.20"
 vergen-git2 = { version = "1.0.0", features = ["build", "cargo", "rustc", "si"] }
 whirlpool_cpi = { path = "./cpis/whirlpool", features = ["no-entrypoint"] }
 zmq = "0.10.0"
